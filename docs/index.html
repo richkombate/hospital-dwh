@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHU Baobab Atlantique 2026</title>
+<meta name="claude:search" content="Tableau de bord hospitalier 2026 d'un hôpital fictif, avec des données simulées. On y filtre par période et par département pour suivre l'activité, les urgences, les services, les médecins, les médicaments, les finances et le palmarès de l'année. Bandeau illustré d'un baobab au coucher du soleil, graphiques turquoise et orange.">
+<meta name="description" content="Tableau de bord décisionnel d'un grand hôpital fictif d'Abidjan : 48 000 consultations simulées sur 2026, du data warehouse au web.">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero band">
+  <svg class="decor" viewBox="0 0 700 420" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+    <defs>
+      <linearGradient id="mer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12707d"/><stop offset="1" stop-color="#0a4853"/></linearGradient>
+      <clipPath id="ciel"><rect width="700" height="312"/></clipPath>
+      <linearGradient id="tronc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a3d1f"/><stop offset=".35" stop-color="#4b2017"/><stop offset="1" stop-color="#2c1514"/></linearGradient>
+    </defs>
+    <circle cx="395" cy="262" r="118" fill="#ff8a3d" clip-path="url(#ciel)"/>
+    <path d="M-4000 312H700V420H-4000Z" fill="url(#mer)"/>
+    <g fill="#ff9d5c"><path d="M300 322h190v4H300z" opacity=".9"/><path d="M325 334h140v4H325z" opacity=".7"/><path d="M350 347h92v4h-92z" opacity=".55"/><path d="M374 361h46v4h-46z" opacity=".4"/></g>
+    <path d="M250 420C360 372 520 352 700 362V420Z" fill="#06303a"/>
+    <g fill="none" stroke="#2c1514" stroke-linecap="round">
+      <path d="M548 190C520 140 480 128 436 118" stroke-width="17"/><path d="M560 180C552 120 520 92 494 66" stroke-width="16"/>
+      <path d="M582 178C588 118 584 84 592 42" stroke-width="16"/><path d="M604 188C628 130 652 112 690 96" stroke-width="17"/>
+      <path d="M480 132C462 112 446 104 424 96M524 106C516 82 524 64 534 44M588 96C608 74 622 66 640 52M640 132C654 138 676 138 696 134M462 124C440 128 424 134 408 146" stroke-width="8"/>
+      <path d="M494 66C484 52 472 48 458 44M494 66C496 50 500 42 498 28M592 42C582 28 574 24 566 18M592 42C600 30 606 24 612 14M436 118C420 112 410 114 398 116" stroke-width="5"/>
+    </g>
+    <path d="M500 384C528 350 522 270 534 184C540 160 610 158 618 184C630 270 626 350 660 384C620 372 540 372 500 384Z" fill="url(#tronc)"/>
+    <g fill="#0e5a4c"><ellipse cx="420" cy="94" rx="40" ry="15"/><ellipse cx="402" cy="136" rx="34" ry="12"/><ellipse cx="470" cy="42" rx="42" ry="15"/><ellipse cx="528" cy="30" rx="44" ry="16"/><ellipse cx="592" cy="18" rx="48" ry="17"/><ellipse cx="650" cy="50" rx="42" ry="15"/><ellipse cx="692" cy="92" rx="38" ry="15"/><ellipse cx="694" cy="136" rx="32" ry="11"/></g>
+    <g fill="#1c8069"><ellipse cx="412" cy="89" rx="26" ry="8"/><ellipse cx="394" cy="132" rx="22" ry="6"/><ellipse cx="461" cy="37" rx="28" ry="8"/><ellipse cx="518" cy="25" rx="30" ry="8"/><ellipse cx="582" cy="12" rx="32" ry="8"/><ellipse cx="641" cy="45" rx="28" ry="8"/><ellipse cx="684" cy="87" rx="25" ry="7"/></g>
+    <g stroke="#0c3038" stroke-width="3" fill="none" stroke-linecap="round"><path d="M250 160q9-9 18 0q9-9 18 0M296 188q7-7 14 0q7-7 14 0M218 196q6-6 12 0q6-6 12 0"/></g>
+  </svg>
+  <div class="hero-texte">
+    <p class="marque">CHU Baobab Atlantique, Abidjan</p>
+    <h1 id="titre">Une année de soins, mois par mois</h1>
+    <p id="chapeau">Chargement des données…</p>
+    <dl id="chiffres"></dl>
+    <p class="mention">Hôpital fictif, données 2026 simulées. Aucun patient ni médecin réel.</p>
+  </div>
+</header>
+
+<nav class="barre" aria-label="Tableau de bord">
+  <div class="onglets scroll" id="onglets"></div>
+  <div class="filtres" id="filtres">
+    <label for="periode">Période</label><select id="periode"></select>
+    <label for="service">Département</label><select id="service"></select>
+    <button id="raz" type="button" hidden>Effacer les filtres</button>
+  </div>
+</nav>
+
+<main id="vue" class="band" tabindex="-1"><p>Chargement…</p></main>
+
+<footer class="band">
+  <p><strong>CHU Baobab Atlantique</strong> est un hôpital inventé pour ce projet de data engineering. Le chiffre d'affaires additionne le coût des consultations et le prix des médicaments prescrits, en francs CFA.</p>
+  <p id="lien-depot"></p>
+</footer>
+<div id="bulle" role="status" hidden></div>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

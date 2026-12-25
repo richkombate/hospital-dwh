@@ -1,0 +1,21 @@
+service_id,nom_service,capacite,batiment,etage,pole
+SRV001,Urgences,80,Bloc A,0,Urgences et soins critiques
+SRV002,Cardiologie,60,Bloc B,2,Médecine
+SRV003,Pédiatrie,90,Bloc C,1,Mère et enfant
+SRV004,Neurologie,45,Bloc B,3,Médecine
+SRV005,Chirurgie,85,Bloc D,2,Chirurgie
+SRV006,Radiologie,20,Bloc E,1,Médico-technique
+SRV007,Gynécologie,75,Bloc C,2,Mère et enfant
+SRV008,Pharmacie,10,Bloc F,0,Médico-technique
+SRV009,Laboratoire,15,Bloc E,2,Médico-technique
+SRV010,Hospitalisation,150,Bloc G,1,Médecine
+SRV011,Oncologie,55,Bloc H,3,Médecine
+SRV012,Orthopédie,60,Bloc D,1,Chirurgie
+SRV013,Pneumologie,40,Bloc B,1,Médecine
+SRV014,Néphrologie,35,Bloc H,1,Médecine
+SRV015,Endocrinologie,30,Bloc B,4,Médecine
+SRV016,Réanimation,28,Bloc A,1,Urgences et soins critiques
+SRV017,Infectiologie,50,Bloc G,2,Médecine
+SRV018,Ophtalmologie,25,Bloc D,3,Chirurgie
+SRV019,ORL,25,Bloc D,4,Chirurgie
+SRV020,Dermatologie,15,Bloc G,3,Médecine

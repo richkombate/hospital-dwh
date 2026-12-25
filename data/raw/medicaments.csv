@@ -1,0 +1,55 @@
+medicament_id,nom_medicament,categorie,prix_unitaire,stock,fournisseur
+MEDIC0001,Artéméther-Luméfantrine,Antipaludique,3200,3184,AfriMed Logistique
+MEDIC0002,Artésunate injectable,Antipaludique,7800,1257,AfriMed Logistique
+MEDIC0003,Quinine,Antipaludique,4100,1814,Sahel Distribution Médicale
+MEDIC0004,Artésunate-Amodiaquine,Antipaludique,2600,251,Golfe Santé Import
+MEDIC0005,Paracétamol,Antalgique,900,1873,Lagune Pharma
+MEDIC0006,Tramadol,Antalgique,3900,922,Sahel Distribution Médicale
+MEDIC0007,Paracétamol-Codéine,Antalgique,3100,413,Sahel Distribution Médicale
+MEDIC0008,Morphine,Antalgique,9200,4038,Lagune Pharma
+MEDIC0009,Ibuprofène,Anti-inflammatoire,1700,1695,Golfe Santé Import
+MEDIC0010,Diclofénac,Anti-inflammatoire,2100,2279,AfriMed Logistique
+MEDIC0011,Kétoprofène,Anti-inflammatoire,2900,2326,Lagune Pharma
+MEDIC0012,Prednisolone,Anti-inflammatoire,3400,4193,AfriMed Logistique
+MEDIC0013,Amoxicilline,Antibiotique,2400,3509,AfriMed Logistique
+MEDIC0014,Amoxicilline-Acide clavulanique,Antibiotique,6900,2065,Lagune Pharma
+MEDIC0015,Ceftriaxone,Antibiotique,8600,1429,Sahel Distribution Médicale
+MEDIC0016,Ciprofloxacine,Antibiotique,4200,3115,Golfe Santé Import
+MEDIC0017,Azithromycine,Antibiotique,5100,1594,Golfe Santé Import
+MEDIC0018,Métronidazole,Antibiotique,1900,1087,AfriMed Logistique
+MEDIC0019,Salbutamol,Respiratoire,4300,1447,Sahel Distribution Médicale
+MEDIC0020,Budésonide,Respiratoire,9800,3645,Golfe Santé Import
+MEDIC0021,Béclométasone,Respiratoire,8700,3357,Lagune Pharma
+MEDIC0022,Ambroxol,Respiratoire,2500,386,Lagune Pharma
+MEDIC0023,Amlodipine,Cardiovasculaire,5200,3872,Lagune Pharma
+MEDIC0024,Énalapril,Cardiovasculaire,4700,1745,AfriMed Logistique
+MEDIC0025,Furosémide,Cardiovasculaire,3300,2842,Sahel Distribution Médicale
+MEDIC0026,Bisoprolol,Cardiovasculaire,6100,2450,AfriMed Logistique
+MEDIC0027,Atorvastatine,Cardiovasculaire,8900,503,Golfe Santé Import
+MEDIC0028,Aspirine cardio,Cardiovasculaire,1900,1052,AfriMed Logistique
+MEDIC0029,Insuline,Antidiabétique,14500,1439,AfriMed Logistique
+MEDIC0030,Metformine,Antidiabétique,3700,3010,Lagune Pharma
+MEDIC0031,Glibenclamide,Antidiabétique,2900,626,Lagune Pharma
+MEDIC0032,Gliclazide,Antidiabétique,5600,2418,AfriMed Logistique
+MEDIC0033,Oméprazole,Digestif,3600,201,Lagune Pharma
+MEDIC0034,Phloroglucinol,Digestif,2700,1883,Lagune Pharma
+MEDIC0035,Métoclopramide,Digestif,2200,396,Golfe Santé Import
+MEDIC0036,Sels de réhydratation,Digestif,800,3594,Lagune Pharma
+MEDIC0037,Carbamazépine,Neurologie,6400,3390,Sahel Distribution Médicale
+MEDIC0038,Valproate de sodium,Neurologie,7700,2272,Golfe Santé Import
+MEDIC0039,Sumatriptan,Neurologie,9600,977,Golfe Santé Import
+MEDIC0040,Fer-Acide folique,Vitamines et minéraux,1800,4080,Lagune Pharma
+MEDIC0041,Vitamine C,Vitamines et minéraux,1100,2595,AfriMed Logistique
+MEDIC0042,Calcium-Vitamine D,Vitamines et minéraux,4400,1405,AfriMed Logistique
+MEDIC0043,Zinc,Vitamines et minéraux,1300,1662,AfriMed Logistique
+MEDIC0044,Cétirizine,Antihistaminique,2300,3140,Golfe Santé Import
+MEDIC0045,Loratadine,Antihistaminique,2600,1293,Golfe Santé Import
+MEDIC0046,Bétaméthasone crème,Dermatologie,3900,3249,Golfe Santé Import
+MEDIC0047,Kétoconazole crème,Dermatologie,3500,1778,AfriMed Logistique
+MEDIC0048,Acide fusidique,Dermatologie,4600,2086,AfriMed Logistique
+MEDIC0049,Tobramycine collyre,Ophtalmologie,4100,1289,Sahel Distribution Médicale
+MEDIC0050,Timolol collyre,Ophtalmologie,7300,4167,Sahel Distribution Médicale
+MEDIC0051,Larmes artificielles,Ophtalmologie,3800,3134,Sahel Distribution Médicale
+MEDIC0052,Tamoxifène,Oncologie,21500,3090,Lagune Pharma
+MEDIC0053,Capécitabine,Oncologie,48500,2793,AfriMed Logistique
+MEDIC0054,Ondansétron,Oncologie,11200,4120,Lagune Pharma
